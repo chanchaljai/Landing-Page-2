@@ -21,12 +21,21 @@ html,body{
 #right{
     height: 100%;
     width: 60%;
-    background-color: yellow;
 }
 #top{
     height: 50%;
     width: 100%;
-    background-color:green;
+    display: flex;
+}
+#top-left{
+    height: 100%;
+    width: 50%;
+    background-color: black;
+}
+#top-right{
+    height: 100%;
+    width: 50%;
+    background-color: yellow;
 }
 #bottom{
     height: 50%;
