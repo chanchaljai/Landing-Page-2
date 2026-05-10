@@ -1,129 +1,110 @@
-*{
-    margin: 0px;
-    padding: 0px;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
-html,body{
-    width: 100%;
-    height: 100%;
+html,
+body {
+  width: 100%;
+  height: 100%;
 }
-#main{
-    min-height: 100vh;
-    width: 100%;
-    display: flex;
+#main {
+  height:100%;
+  width: 100%;
+  display: flex;
 }
-#left{
-    height: 100vh;
-    width: 40%;
-    display: flex;
-    flex-direction: column;
+#left {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
 }
-#lnav{
-    width: 100%;
-    display: flex;
-    padding: 40px 60px;
-    justify-content: space-between;
+#lnav {
+  width: 100%;
+  display: flex;
+  padding: 40px 60px;
+  justify-content: space-between;
 }
-#lnavr{
-    display: flex;
-    align-items: center;
+#lnavr {
+  display: flex;
+  align-items: center;
+}
+#lnavr a {
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+#lnavr i {
+  margin-left: 20px;
+  color: royalblue;
+}
+.centre {
+  text-align: start;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.centre h1 {
+  font-size: 50px;
+  padding: 0px 100px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.centre p {
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 10px;
+  padding: 0px 100px;
+}
+.centre h4 {
+  font-size: 20px;
+  padding: 0px 100px;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+#right {
+  height: 100%;
+  width: 60%;
+}
+#top {
+  height: 50%;
+  width: 100%;
+  display: flex;
+}
+#top-left {
+  height: 100%;
+  width: 50%;
+  background-image: url(https://images.unsplash.com/photo-1528476513691-07e6f563d97f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHBvdHxlbnwwfHwwfHx8MA%3D%3D);
+  background-size: cover;
+  background-position: center;
+}
+#top-right {
+  height: 100%;
+  width: 50%;
+  background-image: url(https://plus.unsplash.com/premium_photo-1670512181061-e24282f7ee78?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8b3JhbmdlfGVufDB8fDB8fHww);
+  background-size: cover;
+  background-position: center;
+}
+#bottom {
+  height: 50%;
+  width: 100%;
+  background-image: url(https://images.unsplash.com/photo-1643576779688-53380749ec09?q=80&w=1206&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+}
 
-}
-#lnavr a{
-    margin-left: 20px;
-    text-decoration: none;
-    font-weight: 600
-}
-#lnavr i{
-    margin-left: 20px;
-    color: royalblue;
-}
-.centre{
-    text-align: start;
-    flex: 1;
-    display: flex;
+@media (max-width: 500px) {
+  #main {
     flex-direction: column;
-    justify-content: center;
-}
-.centre h1{
-    font-size: 50px;
-    padding: 0px 100px;
-    font-weight: 600;
-    margin-bottom: 10px;
-}
-.centre p{
-    font-size: 12px;
-    font-weight: 400;
-    margin-top : 30px;
-    padding: 0px 100px;
-}
-.centre h4{
-    font-size: 20px;
-    padding: 0px 100px;
-    font-weight: 600;
-    margin-top: 30px;
-}
-#right{
-    height: 100vh;
-    width: 60%;
-}
-#top{
-    height: 50vh;
+  }
+  #main #left {
     width: 100%;
-    display: flex;
-}
-#top-left{
     height: 50vh;
-    width: 50%;
-    background-image: url(https://images.unsplash.com/photo-1528476513691-07e6f563d97f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHBvdHxlbnwwfHwwfHx8MA%3D%3D);
-    background-size: cover;
-    background-position: center;
-}
-#top-right{
-    height: 50vh;
-    width: 50%;
-    background-image: url(https://plus.unsplash.com/premium_photo-1670512181061-e24282f7ee78?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8b3JhbmdlfGVufDB8fDB8fHww);
-    background-size: cover;
-    background-position: center;
-}
-#bottom{
-    height: 50vh;
+  }
+  #main #right {
     width: 100%;
-    background-image: url(https://images.unsplash.com/photo-1643576779688-53380749ec09?q=80&w=1206&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
-    background-size: cover;
-    background-position: center;
-}
-
-@media(max-width: 500px){
-    #main{
-        flex-direction: column;
-    }
-    #left{
-        width: 100%;
-        height: 80vh;
-        
-    }
-    #lnav{
-        padding: 15px 10px;
-    }
-    #right{
-        width: 100%;
-    }
-    #top{
-        flex-direction: column;
-        height: auto;
-    }
-    #top-left{
-        width: 100%;
-        height: 50vh;
-    }
-    #top-right{
-        width: 100%;
-        height: 50vh;
-    }
-    #bottom{
-        width: 100%;
-        height: 50vh;
-    }
+  }
 }
